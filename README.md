@@ -1,2 +1,2 @@
-# bjw-capstone-wgu
-Ben Weagraff's WGU BSSWE Capstone Repo
+# BINGE IT
+Ben Weagraff's WGU BSSWE Capstone APP idea
